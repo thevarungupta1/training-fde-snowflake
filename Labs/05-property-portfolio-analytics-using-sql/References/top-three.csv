@@ -1,0 +1,16 @@
+CITY,PROPERTY_ID,PROPERTY_NAME,MONTHLY_RENT,RN
+Bengaluru,731,Building 0731,1347000,1
+Bengaluru,571,Building 0571,1328000,2
+Bengaluru,476,Building 0476,1318000,3
+Chennai,282,Building 0282,1350000,1
+Chennai,167,Building 0167,1349000,2
+Chennai,387,Building 0387,1349000,3
+Gurugram,943,Building 0943,1349000,1
+Gurugram,333,Building 0333,1347000,2
+Gurugram,428,Building 0428,1344000,3
+Hyderabad,764,Building 0764,1350000,1
+Hyderabad,644,Building 0644,1323000,2
+Hyderabad,929,Building 0929,1320000,3
+Mumbai,805,Building 0805,1341000,1
+Mumbai,400,Building 0400,1333000,2
+Mumbai,510,Building 0510,1326000,3

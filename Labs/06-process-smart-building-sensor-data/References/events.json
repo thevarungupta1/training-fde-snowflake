@@ -1,0 +1,54 @@
+[
+  {
+    "property_id": 101,
+    "sensors": [
+      {
+        "type": "temperature",
+        "value": 28
+      },
+      {
+        "type": "humidity",
+        "value": 65
+      }
+    ]
+  },
+  {
+    "property_id": 102,
+    "sensors": [
+      {
+        "type": "temperature",
+        "value": 32
+      },
+      {
+        "type": "humidity",
+        "value": 55
+      }
+    ]
+  },
+  {
+    "property_id": 103,
+    "sensors": [
+      {
+        "type": "temperature",
+        "value": 30
+      },
+      {
+        "type": "humidity",
+        "value": 48
+      }
+    ]
+  },
+  {
+    "property_id": 104,
+    "sensors": [
+      {
+        "type": "temperature",
+        "value": 35
+      },
+      {
+        "type": "humidity",
+        "value": 72
+      }
+    ]
+  }
+]

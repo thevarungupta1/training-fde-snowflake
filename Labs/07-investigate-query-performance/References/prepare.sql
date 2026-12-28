@@ -1,0 +1,17 @@
+-- Lab 07 | Build the 10-million-row payment table
+-- Trainer: replace LEARNER_01 with SHARED for the shared class table, then grant SELECT.
+-- Learner private build: keep your assigned schema. This build consumes compute.
+
+USE WAREHOUSE TRAINING_WH;
+USE DATABASE CBRE_TRAINING_DB;
+USE SCHEMA LEARNER_01;
+SELECT CURRENT_USER(), CURRENT_ROLE(), CURRENT_WAREHOUSE(), CURRENT_DATABASE(), CURRENT_SCHEMA();
+-- Build once in an empty learner schema. For a trainer build replace LEARNER_01 with SHARED.
+CREATE TRANSIENT TABLE L07_PAYMENTS AS
+WITH N AS (SELECT ROW_NUMBER() OVER(ORDER BY SEQ4())-1 AS I
+ FROM TABLE(GENERATOR(ROWCOUNT=>10000000)))
+SELECT I+1 AS PAYMENT_ID, DATEADD(day,MOD(I,365),'2026-01-01'::DATE) AS PAYMENT_DATE,
+ MOD(I*31,100003)+100 AS AMOUNT, SHA2(TO_VARCHAR(I),256) AS REFERENCE_TEXT
+FROM N ORDER BY PAYMENT_DATE;
+-- Shared build only, repeat for each role after granting USAGE on SHARED.
+-- GRANT SELECT ON TABLE CBRE_TRAINING_DB.SHARED.L07_PAYMENTS TO ROLE CBRE_L01;

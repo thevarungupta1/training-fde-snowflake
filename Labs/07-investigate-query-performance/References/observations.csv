@@ -1,0 +1,5 @@
+run,query_id,range,elapsed_ms,bytes_scanned,partitions_scanned,partitions_total,warehouse_cache_pct,notes
+A,,,,,,,,
+B,,,,,,,,
+C,,,,,,,,
+D,,,,,,,,
