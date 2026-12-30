@@ -1,0 +1,158 @@
+[
+  {
+    "building": "BLD-A",
+    "question": "Why did HVAC-101 stop cooling?",
+    "expected": [
+      "INS-001-P1-section-0"
+    ],
+    "fact": "refrigerant leak"
+  },
+  {
+    "building": "BLD-A",
+    "question": "What did the inspector request for HVAC-101?",
+    "expected": [
+      "INS-001-P1-section-0"
+    ],
+    "fact": "leak test"
+  },
+  {
+    "building": "BLD-A",
+    "question": "What happened to LIFT-201?",
+    "expected": [
+      "INS-001-P2-section-0"
+    ],
+    "fact": "noise"
+  },
+  {
+    "building": "BLD-A",
+    "question": "Who handles LIFT-201 service?",
+    "expected": [
+      "MAN-001-P2-section-0"
+    ],
+    "fact": "North Services"
+  },
+  {
+    "building": "BLD-A",
+    "question": "What is the HVAC-101 inspection interval?",
+    "expected": [
+      "MAN-001-P1-section-0"
+    ],
+    "fact": "30"
+  },
+  {
+    "building": "BLD-A",
+    "question": "What does E-104 mean?",
+    "expected": [
+      "MAN-001-P3-section-0"
+    ],
+    "fact": "sensor mismatch"
+  },
+  {
+    "building": "BLD-A",
+    "question": "When is HVAC-101 filter inspection due?",
+    "expected": [
+      "INS-001-P3-section-0"
+    ],
+    "fact": "January"
+  },
+  {
+    "building": "BLD-B",
+    "question": "Why did the east wing lose cooling?",
+    "expected": [
+      "INS-002-P1-section-0"
+    ],
+    "fact": "blocked"
+  },
+  {
+    "building": "BLD-B",
+    "question": "What was observed on AHU-B2-047?",
+    "expected": [
+      "INS-002-P2-section-0"
+    ],
+    "fact": "dust"
+  },
+  {
+    "building": "BLD-B",
+    "question": "What is the interval for AHU-B2-041?",
+    "expected": [
+      "MAN-002-P1-section-0"
+    ],
+    "fact": "15"
+  },
+  {
+    "building": "BLD-B",
+    "question": "What is the interval for AHU-B2-047?",
+    "expected": [
+      "MAN-002-P3-section-0"
+    ],
+    "fact": "30"
+  },
+  {
+    "building": "BLD-B",
+    "question": "What is the interval for AHU-B2-048?",
+    "expected": [
+      "MAN-002-P2-section-0"
+    ],
+    "fact": "45"
+  },
+  {
+    "building": "BLD-B",
+    "question": "Who owns HVAC-102 service?",
+    "expected": [
+      "MAN-002-P4-section-0"
+    ],
+    "fact": "Metro"
+  },
+  {
+    "building": "BLD-C",
+    "question": "What check did GEN-301 fail?",
+    "expected": [
+      "INS-003-P1-section-0"
+    ],
+    "fact": "battery"
+  },
+  {
+    "building": "BLD-C",
+    "question": "Why did HVAC-103 lose cooling?",
+    "expected": [
+      "INS-003-P2-section-0"
+    ],
+    "fact": "compressor"
+  },
+  {
+    "building": "BLD-A",
+    "question": "What was the lift symptom and who services it?",
+    "expected": [
+      "INS-001-P2-section-0",
+      "MAN-001-P2-section-0"
+    ],
+    "fact": "noise and North Services"
+  },
+  {
+    "building": "BLD-B",
+    "question": "What finding and interval apply to AHU-B2-047?",
+    "expected": [
+      "INS-002-P2-section-0",
+      "MAN-002-P3-section-0"
+    ],
+    "fact": "dust and 30 days"
+  },
+  {
+    "building": "BLD-A",
+    "question": "Who completed the HVAC-101 repair?",
+    "expected": [],
+    "fact": ""
+  },
+  {
+    "building": "BLD-C",
+    "question": "What was the generator purchase price?",
+    "expected": [],
+    "fact": ""
+  },
+  {
+    "building": "BLD-B",
+    "question": "What is the lease expiry?",
+    "expected": [],
+    "fact": ""
+  }
+]

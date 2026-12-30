@@ -1,0 +1,5 @@
+INS-001 | Building A | 2026-11-12 | page 1
+A1. HVAC-101 on floor 3 stopped cooling. A refrigerant leak was confirmed.
+The inspector requested a leak test. Priority High. No repair completion was recorded.
+A2. LIFT-201 made unusual noise. Priority Medium. Schedule a bearing inspection.
+A3. The lobby lighting passed inspection. The inspection team did not estimate costs.

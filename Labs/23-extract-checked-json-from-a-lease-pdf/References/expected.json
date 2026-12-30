@@ -1,0 +1,9 @@
+[
+  {
+    "lease_id": "L-1001",
+    "tenant": "ABC Technologies",
+    "expiry": "2028-03-31",
+    "rent_inr": 250000,
+    "notice_days": 90
+  }
+]

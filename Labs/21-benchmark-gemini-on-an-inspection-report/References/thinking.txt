@@ -1,0 +1,1 @@
+For a model supporting LOW, rerun one request with ask(prompt, name, config=types.GenerateContentConfig(thinking_config=types.ThinkingConfig(thinking_level="LOW"))). Compare usage and quality. Record model ID and settings.

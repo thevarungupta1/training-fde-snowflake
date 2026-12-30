@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn
+httpx>=0.27,<1
+pydantic>=2.7,<3
+pytest>=8,<10
+sqlalchemy[asyncio]>=2.0,<2.1
+asyncpg
+aiosqlite
+python-dotenv
+psycopg[binary]>=3.2,<4
+google-genai==3.12.0
+pandas
+pymupdf
+ipykernel

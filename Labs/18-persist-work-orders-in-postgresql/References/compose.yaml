@@ -1,0 +1,14 @@
+name: facilities-training
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: learner
+      POSTGRES_DB: facilities
+      POSTGRES_PASSWORD: ${LAB_PASSWORD:?Set LAB_PASSWORD}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - facilities:/var/lib/postgresql/data
+volumes:
+  facilities:

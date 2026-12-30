@@ -1,0 +1,100 @@
+[
+  {
+    "doc": "INS-001",
+    "b": "BLD-A",
+    "p": 1,
+    "asset": "HVAC-101",
+    "text": "BLD-A | HVAC-101 | INS-001 | Page 1\nCooling failure on floor 3. A refrigerant leak was confirmed. The inspector requested a leak test. Repair was not confirmed.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-001",
+    "b": "BLD-A",
+    "p": 2,
+    "asset": "LIFT-201",
+    "text": "BLD-A | LIFT-201 | INS-001 | Page 2\nUnusual noise in the lift. A bearing inspection was requested. Priority Medium.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-001",
+    "b": "BLD-A",
+    "p": 3,
+    "asset": "HVAC-101",
+    "text": "BLD-A | HVAC-101 | INS-001 | Page 3\nFilter inspection is due in January. Facilities coordinator Priya owns the follow-up.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-001",
+    "b": "BLD-A",
+    "p": 1,
+    "asset": "HVAC-101",
+    "text": "BLD-A | HVAC-101 | MAN-001 | Page 1\nAir conditioning equipment inspection interval is 30 days. Log readings in the plant register.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-001",
+    "b": "BLD-A",
+    "p": 2,
+    "asset": "LIFT-201",
+    "text": "BLD-A | LIFT-201 | MAN-001 | Page 2\nThe lift service provider is North Services. Service interval is 60 days.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-001",
+    "b": "BLD-A",
+    "p": 3,
+    "asset": "HVAC-101",
+    "text": "BLD-A | HVAC-101 | MAN-001 | Page 3\nFault E-104 indicates a sensor mismatch. Refer to the approved sensor checklist.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-002",
+    "b": "BLD-B",
+    "p": 1,
+    "asset": "HVAC-102",
+    "text": "BLD-B | HVAC-102 | INS-002 | Page 1\nReduced cooling in the east wing. A blocked air filter was found. The request went to Metro Service.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-002",
+    "b": "BLD-B",
+    "p": 2,
+    "asset": "AHU-B2-047",
+    "text": "BLD-B | AHU-B2-047 | INS-002 | Page 2\nThe air handler intake showed dust buildup in November. Owner is East Engineering.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-002",
+    "b": "BLD-B",
+    "p": 1,
+    "asset": "AHU-B2-041",
+    "text": "BLD-B | AHU-B2-041 | MAN-002 | Page 1\nAir handling unit maintenance procedure. Check intake records every 15 days. Reference BLUE.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-002",
+    "b": "BLD-B",
+    "p": 2,
+    "asset": "AHU-B2-048",
+    "text": "BLD-B | AHU-B2-048 | MAN-002 | Page 2\nAir handling unit maintenance procedure. Check intake records every 45 days. Reference RED.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-002",
+    "b": "BLD-B",
+    "p": 3,
+    "asset": "AHU-B2-047",
+    "text": "BLD-B | AHU-B2-047 | MAN-002 | Page 3\nService interval is 30 days. Review the intake log and schedule filter inspection. Reference AMBER.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "MAN-002",
+    "b": "BLD-B",
+    "p": 4,
+    "asset": "HVAC-102",
+    "text": "BLD-B | HVAC-102 | MAN-002 | Page 4\nThe cooling plant service interval is 90 days. Owner is Metro Service.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-003",
+    "b": "BLD-C",
+    "p": 1,
+    "asset": "GEN-301",
+    "text": "BLD-C | GEN-301 | INS-003 | Page 1\nThe generator failed its battery check. Replacement is awaiting approval.\nTraining record. Refer to the local equipment register before requesting work."
+  },
+  {
+    "doc": "INS-003",
+    "b": "BLD-C",
+    "p": 2,
+    "asset": "HVAC-103",
+    "text": "BLD-C | HVAC-103 | INS-003 | Page 2\nCooling loss was attributed to a compressor malfunction. The service desk logged a repair.\nTraining record. Refer to the local equipment register before requesting work."
+  }
+]

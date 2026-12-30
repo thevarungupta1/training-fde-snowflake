@@ -1,0 +1,1 @@
+In practice only, add models.py with Pydantic Order(title: str, priority default Medium, allowed Low, Medium, High, Critical). Add queue(order) to service.py. High and Critical return urgent, others standard. Cover all values, default and invalid input in test_priority.py. Preserve existing functions.

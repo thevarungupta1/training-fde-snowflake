@@ -1,0 +1,37 @@
+[
+  {
+    "lease_id": "L-1001",
+    "tenant": "ABC Technologies",
+    "expiry": "2028-03-31",
+    "rent_inr": 250000,
+    "notice_days": 90
+  },
+  {
+    "lease_id": "L-1002",
+    "tenant": "Global Retail",
+    "expiry": "2027-02-15",
+    "rent_inr": 160000,
+    "notice_days": 60
+  },
+  {
+    "lease_id": "L-1003",
+    "tenant": "XYZ Services",
+    "expiry": "2028-12-31",
+    "rent_inr": 200000,
+    "notice_days": null
+  },
+  {
+    "lease_id": "L-1004",
+    "tenant": "Metro Labs",
+    "expiry": "2029-12-31",
+    "rent_inr": 180000,
+    "notice_days": 30
+  },
+  {
+    "lease_id": "L-1005",
+    "tenant": "Delta Stores",
+    "expiry": "2026-09-30",
+    "rent_inr": 140000,
+    "notice_days": 60
+  }
+]
